@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocSmith</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23c2703d'/><path d='M10 8h8l5 5v11H10z' fill='%23fbf8f2'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><span class="logo"><svg viewBox="0 0 24 24"><path d="M7 4h7l4 4v12H7z" fill="currentColor"/><path d="M14 4v4h4" fill="none" stroke="var(--primary)" stroke-width="1.6"/></svg></span>DocSmith</a>
+  <nav>
+    <a href="#/" data-nav="home">All tools</a>
+    <a href="#/workflows" data-nav="workflows">Workflows</a>
+  </nav>
+  <div class="top-search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search" placeholder="Search tools…   ( / )" autocomplete="off"></div>
+  <button class="status" id="status" title="Optional programs"><i></i><span>Local</span></button>
+</header>
+<main id="view"></main>
+<div id="toast"></div>
+<div id="dropOverlay"><div>Drop files to add them</div></div>
+<script src="/icons.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

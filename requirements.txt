@@ -1,0 +1,11 @@
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+pymupdf>=1.24
+pymupdf4llm>=0.0.17
+pdf2docx>=0.5.8
+openpyxl>=3.1
+python-pptx>=0.6.23
+pillow>=10.0
+pywin32>=306; sys_platform == "win32"
+markdown>=3.5
